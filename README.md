@@ -1,5 +1,11 @@
 # Twitter Clone — Social Platform Backend
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/twitter-clone-app)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 A Node.js and Express backend for a Twitter-style social application. It exposes API routes for user authentication, tweets, language preferences, OTP workflows, payments and subscriptions, with MongoDB persistence.
 
 > **Who this is for:** Developers learning how a social application's backend is organized, or exploring REST APIs, MongoDB and subscription workflows.
